@@ -1,0 +1,149 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #172e38, #2b515e, #2a6883);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 48px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+header em {
+    display: block;
+    margin-top: 15px;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* Navigation */
+nav {
+    background-color: #111;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 15px 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+nav ul li a:hover {
+    color: #00c6ff;
+}
+
+/* Section Common */
+section {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    font-size: 30px;
+    color: #203a43;
+    margin-bottom: 20px;
+    border-left: 6px solid #00c6ff;
+    padding-left: 12px;
+}
+
+section h3 {
+    margin-top: 25px;
+    color: #2c5364;
+}
+
+section p {
+    margin-top: 10px;
+    text-align: justify;
+}
+
+/* Lists */
+section ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+section ul li {
+    margin-bottom: 8px;
+}
+
+/* Contact Form */
+form {
+    margin-top: 20px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #00c6ff;
+}
+
+/* Contact Info */
+#contact p strong {
+    color: #203a43;
+}
+
+/* Footer */
+footer {
+    background-color: #0f2027;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
