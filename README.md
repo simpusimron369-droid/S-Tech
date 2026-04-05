@@ -1,1 +1,1 @@
-# S-Tech
+# S-technology
